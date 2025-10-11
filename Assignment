@@ -1,0 +1,57 @@
+# Assignment1
+# number = float(input("enter number"))
+# if number % 3==0 and number % 5==0:
+#     print("the number is divisible by both")
+# elif number % 5==0:+
+#     print("the number is divisible by 5")
+# elif number % 3==0:
+#     print(" the number is divisible by 3")
+# else:
+#     print("Number is divided by none")
+
+# Assignment2
+# original_price=float(input("enter original price"))
+
+# if original_price > 100:
+#     discount_price = original_price * 0.20
+#     print("discounted_price")
+# elif original_price <100:
+#     print("no discount")
+# else:
+#     print("invalid enter number")
+
+# Assignment3
+# user_input =float(input("enter your age"))
+# if user_input >=18:
+#      print("You are eligible to vote")
+# else:
+#      print("You are not eligible to vote")
+
+# Assignment4
+# num1 =float(input("enter the first number"))
+# num2 =float(input("enter the second number"))
+# num3 =float(input("enter the third number"))
+# num4 =float(input("enter the fourth number"))
+# operations=input("enter your operation sign")
+
+# if operations=="+":
+#     print(num1+num2+num3+num4)
+# elif operations=="-":
+#     print(num1-num2-num3-num4)
+# elif operations=="*":
+#     print(num1*num2*num3*num4)
+# elif operations=="/":
+#     if num1==0 or num2==0 or num3==0 or num4==0
+#     print("undifind")
+# else:
+#     print(num1/num2/num3/num4)
+
+
+
+def print_numbers(numbers):
+    for num in numbers:
+        print(num)
+
+# Example usage:
+my_list = [10, 20, 30, 40, 50]
+print_numbers(my_list)

@@ -1,0 +1,156 @@
+# x = "4"
+# x = "sally"
+# print(x)
+# print(x)
+
+# x = 3
+# y = 3
+# z = 3
+# print(x, y, z)
+
+# x = "ama"
+# y = 14
+# print(type(x))
+# print(type(y)) 
+
+# x, y, z= "apple", "banna", "mango"
+# print(type(x))
+# print(y)
+# print(z)
+
+# x = y = z = "pineapple"
+# print(x)
+# print(y)
+# print(z)
+
+# fruits = ["mango","banna", "cherry"]
+# x, y, z = fruits
+# print(x)
+# print(y)
+# print
+
+# x = "Awesome"
+# def myfunc():
+#     print("Python is " + x)
+# myfunc()
+
+# x = "Awesome"
+
+# def myfunc():
+#     x = (" fantastic")
+#     print("Phython is" +  x)
+# myfunc()
+
+# def myfunc():
+    
+#     x = (" fantastic")
+#     print("phython is" + x)
+# myfunc()
+
+# import random
+# print(random.randrange(1, 10))
+
+# a = ("Hello, World")
+# print(a[7])
+# for x in "banana":
+#     print(x)
+# a = " hello, world"
+# print(len(a))
+# txt = " the best things are free in life"
+# if "free" in txt:
+#     print("Yes, 'free' is present") 
+
+# b = "Hello, World!"
+# print(b.split(","))
+# age = 36
+# txt = f"my name is john, i am {age}"
+# print(txt)
+# price = 59
+# txt = f"The price is {price:.2f} dollars"
+# print(txt)
+# txt = f"The price is {20 * 59} dollars"
+# print(txt)
+# txt = "We are the so-called \"Vikings\" from the north."
+# print(txt)
+# x = "Hello"
+# y = 15
+
+# print(bool(x))
+# print(bool(y))
+# class myclass():
+#   def __len__(self):
+#     return 0
+
+# myobj = myclass()
+# print(bool(myobj))
+# def myFunction() :
+#   return False
+
+# if myFunction():
+#   print("YES!")
+# else:
+#   print("NO!")
+
+
+# class MyClass:
+#   x = 5
+# p1 = MyClass()
+# print(p1.x)
+
+# class Person:
+#   def __init__(self, name, age):
+#     self.name = name
+#     self.age = age
+
+#   def myfunc(self):
+#     print("Hello my name is " + self.name)
+
+# p1 = Person("John", 36)
+# p1.myfunc()
+
+# class Vote_Eligibility:
+#     age = 17
+#     def voteAcceptance(self, age):
+#         if self.age > 17:
+#             print('you can vote')
+#         else:
+#             print('you cant vote')
+
+# vote = Vote_Eligibility()
+# # vote.voteAcceptance(17)
+# vote.voteAcceptance(20)
+# class calculator:
+#     def division(self, number):
+#         if number % 3 ==0 and number % 5 ==0:
+#             print("yes divisible by both")
+#         elif number % 5==0:
+#             print("number is divisible by 5")
+#         elif number % 3==0:
+#             print("number is divisible by 3")
+
+# result = calculator()
+# result.division(1)
+  
+class Contactbook:
+    contact_details = []
+    def add_contact(self, name, phone):
+        self.contact_details.append({
+            'name' : name,
+            'phone' : phone
+        })
+        print(self.contact_details)
+
+    def remove_contact(self, name):
+        for person in self.contact_details:
+            if person['name'] == name:
+              self.contact_details.remove(person)
+              print(self.contact_details)
+    def view_contact(self):
+        print(self.contact_details)
+
+
+
+person_details = Contactbook()
+person_details.add_contact('alice', '1235455-555')
+person_details.add_contact('joe', '75115455-555')
+person_details.remove_contact('alice')

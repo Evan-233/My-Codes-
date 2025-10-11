@@ -1,0 +1,7 @@
+# def create_room(room_number, price, is_booked=False):
+#     room_ditc: {
+#         "room_number"= room_number,
+#         "price",price,
+#         "is_booked", is_booked
+
+# }

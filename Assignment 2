@@ -1,0 +1,53 @@
+#work1
+# numbers = [2, 4, 4, 45, 4, 5]
+
+# for i in numbers:
+#     if i < 0:
+#         print(i)
+#         break
+# else:
+#     print("no negative numbers")  
+
+#work 2
+# numbers = [2 ,3 ,4 ,5 ,6 ,7 ,8]
+
+# even_numbers = []
+# odd_numbers = []
+
+# for i in numbers:
+#     if i % 2==0:
+#         print(even_numbers)
+#     else:
+#         print(odd_numbers)
+
+
+# words = ["the" ,"man" ,"has" ,"been" ,"faithful" ,"to" ,"his" ,"wife"]
+# for i in words:
+#     if len(i) > 5:
+#         print(i)
+
+
+# list = []
+# options = ''
+# while options != '4':
+#     print('select from option 1 - 4')
+#     print('1 Add item')
+#     print('2 remove item')
+#     print('show item')
+#     print('Quit application')
+ 
+#     options = input("select an option \n")
+
+#     match options:
+#        case '1':
+#         item = input("enter the item \n")
+#         item.append(item)
+#        case '2':
+#           item = item("Enter item to remove from the list \n")
+#           item.remove(item)
+#        case '3':
+#           print(item)
+#        case '4':
+#           break
+
+

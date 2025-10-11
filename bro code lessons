@@ -1,0 +1,199 @@
+# #string
+# first_name = "Bro"
+# print(f"hello {first_name}")
+# food = "pizza"
+
+# print(f"You like {food}")
+# email = "fake@bro.com"
+# print(f"your email is: {email}")
+
+# #integer
+# age = 54
+# print(f"you are {age} years old")
+# quantity = 3
+# print(f"you are buying {quantity} items")
+
+# #boolean
+# is_online = False
+
+# if is_online:
+#     print("you are active")
+# else:
+#     print("not active")
+
+# user input
+# name = input("what is your name?:")
+# age = input("How old are you?:")
+
+# age = int(age)
+# age = age + 1
+
+# print(f"Welome, {name}")
+# print("Happy birthday")
+# print(f"you are {age} years old.")
+
+# length = float(input("emter length"))
+# width = float(input("enter width"))
+# area = length + width 
+# print(f"The area of a rectangle {area}cm²")
+
+# # shopping cart program
+# item = input("what item would you like to buy?: ")
+# Quantity = int(input("how many quantities would you buy? "))
+# price = float(input("whats the price of the item:? "))
+# Total = Quantity + price
+# print(f"The total amount payable is: {Total}gh")
+# print("Thank you for your Purchase.")
+
+# # Madlibs game
+# Adjective = input("Enter an adjective: ")
+# Noun = input("Enter a noun: (Name/place)" )
+# verb1 = input("Enter a verb: ")
+# verb2 = input("enter a verb: ")
+
+
+# print(f"I went to the {Adjective} zoo toaday")
+# print(f"I was suprised to see {Noun} there")
+# print(f"He was {verb1} seeing me!")
+# print(f"This is because,he is {verb2}")
+# print("But i dont care")
+
+# if statement
+# age = int(input("Enter your age: "))
+# if age >=18:
+#     print("You are now signed up!")
+# else:
+#     print("You must be 18+ to be eligible")
+# print("Thank you!")
+
+# name = input("Enter your name: ")
+# if name == "":
+#     print("Please enter your name!")
+# else:
+#     print(f"Hello {name}!")
+#     print("welcome")
+
+# # calculator
+# operator = input("Enter an operator (+ - * /): ")
+# num1 = float(input("Enter the first number: "))
+# num2 = float(input("Enter the second number: "))
+# if operator not in ["+", "-", "*", "/"]:
+#     print("Enter the correct operator")
+# elif operator == "+":
+#     results= num1 + num2
+#     print(round(results, 3))
+# elif operator == "-":
+#     results= num1 - num2
+#     print(round(results, 3))
+# elif operator == "*":
+#     results= num1 * num2
+#     print(round(results, 3))
+# elif operator == "/":
+#     if num2 != 0:
+#      results= num1 / num2
+#      print(round(results, 3))
+#     else:
+#      print("Error: Cant divide by zero")
+
+# num1 = float(input("enter the first number: "))
+# num2 = float(input("enter the second number: "))
+# operator = input("enter the opertor")
+
+# sum = (num1 + num2)
+# subtraction = (num1 - num2)
+# multiplication = (num1 * num2)
+
+# print(f"{sum},\nsub {subtraction},\nmul {multiplication}")
+
+# number = [1,2,3,4,5,6,7,8,9,10]
+# # if number[0] == number[-1]:
+#     print("They are the same")
+# else:
+# #     print("They are not the same")
+# number[3] = 20 #replace
+# number.append (100) #addition
+# number.remove (5) #remove
+# print(number)
+
+# funtions 
+# def Happy_Birthday(name,age):
+#     print(f"Happy birthday to you {name}!")
+#     print(f"You are {age} years old")
+#     print()
+
+# Happy_Birthday("Kofi", 20)
+# Happy_Birthday("Ama", 24)
+# Happy_Birthday("Abena", 22)
+
+# def display_invoice(user_name, amount, due_date):
+#     print(f"Hello, {user_name}!")
+#     print(f"Your groceries bill ${amount:.2f} is due on: {due_date}")
+
+# display_invoice("Kwadwo", 700, "25th May")
+
+# return
+# def add(x, y):
+#     z = x + y
+#     return z
+
+# def multiply(x, y):
+#     z = x * y
+#     return z
+
+# def subtract(x, y):
+#     z = x - y
+#     return z
+
+# def divide(x, y):
+#     z = x / y
+#     return z
+
+# print(add(1, 2))
+# print(multiply(1, 2))
+# print(subtract(1, 2))
+# print(divide(1, 2))
+
+# def create_name(first, last):
+#     first = first.capitalize()
+#     last = last.capitalize()
+#     return first + " " + last
+
+
+# full_name = create_name("bro", "code")
+# print(full_name)
+
+
+# import time
+# def count(start, end):
+#     for x in range(start, end+1):
+#         print(x)
+#         time.sleep(1)
+#     print("Done!")
+
+# # count=(0, 10)
+
+# for x in range(1, 10):
+#     print(x, end=' ')
+
+# def get_phone(country, area, first, last):
+#     return f"{country}-{area}-{first}-{last}"
+
+# phone_num=get_phone(country=233, area=553, first=269, last=456)
+# print(phone_num)
+
+# *args function
+# def student_name(*args):
+#     for arg in args:
+#         print(arg, end=" ")
+
+# student_name("John", "Mensah", "Boadi")
+
+# numbers = [1, 2, 4, 5, 6] 
+
+# for number in numbers:
+#     print(number)
+
+Fruits = {"mango", "banana", "coconut", "pineapple"}
+
+for fruit in Fruits:
+    print(fruit, end=" ")

@@ -1,0 +1,82 @@
+# my_tuple= (1, 2, 3)
+# for i in my_tuple:
+#     print(i)
+
+# my_set ={'hello', 1, 2, 1, False, 0}
+# print(my_set)
+# print("i" in my_set)
+
+# # print "i" in my_set
+# s= "cotton"
+# my_set.add(s)
+# for i in my_set:(s)
+# print(my_set)
+
+# a = (1, 2, 3)
+# b = (2, 3, 4)
+
+
+# union
+# print(a | b)
+# intersertion
+# print(a & b)
+# # difference
+# print(a - b)
+# # symetric difference
+# print(a ^ b)
+
+#dictionary
+
+# person_one = {"name": 'kofi', "age": 26}
+# person_two = dict(name="Yaw", age=56)
+# print(person_one)
+# print(person_one["name"])
+# print(person_two.keys())
+# person_two['name']= "Abena"
+# print(person_two)
+# print(person_two.popitem())
+
+# for key, value in person_one.items():
+#     print(f"{key} : {value}")
+
+# for key in person_one:
+#     print(key)
+
+
+# cat = {
+#     "name": "Mayhem",
+#     "action": {"speaks", "walks"},
+#     "breed": ("african", "Asian")
+# }
+# print
+
+# Funtions
+# def great():
+#     print('Welcome Evans')
+# great()
+
+# def sum():
+#     print(1 + 1)
+# sum()
+
+# def greet(name):
+#     print(f'Welcome {name}')
+
+# greet('Evans')
+# greet('Appiah')
+
+# def sum(num1, num2):
+#     print(num1 + num2)
+
+# sum(2, 3)
+# sum(25,30)
+
+# def divide(num1, num2 = 10:):
+
+
+# num = [1, 2, 3, 4, 5]
+# def sum(numbers):
+#     for i in numbers:
+#         print(i)
+# sum=[1, 2, 3, 4, 5]
+# print()

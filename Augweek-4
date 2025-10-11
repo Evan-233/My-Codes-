@@ -1,0 +1,54 @@
+# class Car:
+#    def __init__(self, model, color,  year, name):
+#       self.model = model
+#       self.color = color
+#       self.year = year 
+#       self.name = name 
+
+#    def speed(self):
+#       print(f"My {self.name} {self.model} travels 20kmps")
+
+# # instance/object
+# toyota = Car("A50", "red", 2024, "toyota")
+# kia = Car("picanto", "black", 2000, "kia")
+# print(kia.year)
+# kia.speed()
+
+# class calculator:
+#    def add(self, num1, num2):
+#       print(num1 + num2)
+
+#    def subtract(self, num1, num2):
+#       print(num1 - num2)
+
+#    def multiply(self, num1, num2):
+#       print(num1 * num2)
+
+#    def division(self, num1, num2):
+#       print(num1 / num2)
+
+#    def eligibility(self, age):
+#       if age >=18:
+#          print("You are eligibile to vote")
+#       else:
+#          print("You are not eligible to vote")
+
+#    def number(self, num):
+
+#       if num % 3 ==0 and num % 5 ==0:
+#             print("The number is divisible by both") 
+#       elif num % 5 ==0:
+#          print("Number divisible by 5")
+#       else:
+#          num % 3 ==0
+#          print("Number divisible by 3")
+
+   
+# result = calculator()
+# result.add(8,40)
+# result.division(8,4)
+# result.eligibility(12)
+# result.number(15)
+
+class Task:
+    

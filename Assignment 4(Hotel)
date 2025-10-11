@@ -1,0 +1,66 @@
+def create_room(rooms, room_number, price, is_booked=False):
+    room = {
+        "room_number": room_number,
+        "price": price,
+        "is_booked": is_booked
+    }
+    rooms.append(room)
+    return rooms
+
+# 2. Book Room
+def book_room(rooms, room_number):
+    for room in rooms:
+        if room["room_number"] == room_number:
+            if not room["is_booked"]:
+                room["is_booked"] = True
+                return "Room booked successfully."
+            else:
+                return "Room is already booked."
+    return "Room not found."
+
+# 3. Check Room Availability
+def check_availability(rooms, room_number):
+    for room in rooms:
+        if room["room_number"] == room_number:
+            return not room["is_booked"]
+    return False
+
+# 4. Show All Rooms
+def show_all_rooms(rooms):
+    for room in rooms:
+        print("Room Number:", room["room_number"])
+        print("Price:", room["price"])
+        print("Booked:", room["is_booked"])
+        print("------")
+    return rooms
+
+# 5. Remove Room
+def remove_room(rooms, room_number):
+    for room in rooms:
+        if room["room_number"] == room_number:
+            rooms.remove(room)
+            return "Room removed successfully."
+    return "Room not found."
+
+
+# Example usage
+rooms_list = []
+
+# Add rooms
+create_room(rooms_list, 101, 50)
+create_room(rooms_list, 102, 75)
+
+# Show rooms
+show_all_rooms(rooms_list)
+
+# Book a room
+print(book_room(rooms_list, 101))
+
+# Check availability
+print(check_availability(rooms_list, 102))
+
+# Remove a room
+print(remove_room(rooms_list, 102))
+
+# Show rooms again
+show_all_rooms(rooms_list)

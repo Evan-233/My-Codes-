@@ -1,0 +1,63 @@
+# try:
+#     print(3/0)
+# except Exception:
+#     print("cant divide by zero")
+
+
+# try:
+#     num= float(input("enter number"))
+#     # print(10 / num)
+# except ValueError as Exception:
+#     print("an error occured:","enter a value")
+# except ZeroDivisionError as ex:
+#     print(ex)
+# else:
+#     print(10 / num)
+# finally:
+#     print("error")
+
+class Animal: 
+
+    # name= "Buddy" #Attibute
+#method
+#     def __init__(self, name):
+#      self.name = name
+
+#     def speak(self,):
+#         print(f"wolf", self.name, "says", sound)
+
+
+# #objects/instance of the class
+# animal1 = Animal("buddy")
+# print(animal1.name) 
+# animal1.name = "Husky"
+# animal1.speak("meeeeww")
+
+# # class car:
+#    def __init__(self, model, year):
+#       self.model= model
+#       self.year=year
+#     def drive(self) :
+    
+# def drive(self,):
+#    print(self.model, "year")
+
+# # class Calculator:
+#     def __init__(self, num1, num2):
+#         self.num1 = num1   
+#         self.num2 = num2   
+
+#     def addition(self):
+#         print(self.num1 + self.num2) 
+
+#     def subtraction(self):
+#         print(self.num1 - self.num2)  
+
+#     def multiplication(self):
+#         print(self.num1 * self.num2) 
+
+#     def division(self):
+#         if self.num2 != 0:             
+#             print(self.num1 / self.num2)
+#         else:
+#             print ("Error: Cannot divide by zero")

@@ -1,0 +1,81 @@
+class Book:
+    def __init__(self, title, author, isbn, available_copies):
+        self.title = title
+        self.author = author
+        self.isbn = isbn
+        self.available_copies = available_copies
+        
+    def display_info(self):
+        print(f"Title: {self.title}, Author: {self.author}, ISBN: {self.isbn}, Availabe Copies: {self.available_copies}")
+
+class Member():
+    def init(self, member_id, name):
+        self.member_id = member_id      
+        self.name = name
+        self.borrowed_books = []
+        
+    def borrow_book(self, book):
+        if book.available_copies > 0:
+            self.borrowed_books.append(book.title)
+            book.available_copies -= 1
+            
+        else:
+            print("No Book available")
+    
+    def return_book(self, book):
+        if book.title in self.borrowed_books:
+            self.borrowed_books.remove(book.title)
+            book.available_copies += 1
+
+class Library:
+    books = []
+    def add_book(self, book):
+        self.books.append(book)
+        
+    def search_book(self, title):
+        for book in self.books:
+            if book.title == title:
+                return book
+            
+    def display_book(self):
+        if self.books == []:
+            print('No book availabe')
+        else:
+            for book in self.books:
+                book.display_info()
+                
+lib = Library()
+
+b1 = Book("The art of be-ing alone","Andrew Tate", "457-452", 10)
+b2 = Book("Your brain is always listening","Joe Cole", "147-785", 10)
+b3 = Book("How to fix the future", "Andrew Keen", "789-5234", 5)
+
+lib.add_book(b1)
+lib.add_book(b2)
+lib.add_book(b3)
+
+m1 = Member(123, "Andrew")
+m2 = Member(213, "Joe")
+
+borrow_book = lib.search_book("The art of being Alone")
+if borrow_book:
+    m1.borrow_book(borrow_book)
+    m2.borrow_book(borrow_book)
+
+    lib.display_book()
+print("\n")
+
+if borrow_book:
+    m1.return_book(borrow_book)
+    lib.display_book()
+print("\n")
+
+print(m2.borrowed_books)
+
+print("\n")
+
+print(m1.borrowed_books)
+
+b1.display_info()
+b2.display_info()
+b3.display_info()
